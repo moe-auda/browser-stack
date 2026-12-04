@@ -739,3 +739,7 @@ date,url,profile,pageLoadTime_ms,firstContentfulPaint_ms,speedIndex_ms,largestCo
 2026-11-30,"https://www.pressreader.com/usa/usa-today-us-edition/20241113/281535116518251","Windows 11 — Chrome",327,847,4627,4776,68,3612,,
 2026-11-30,"https://www.pressreader.com/catalog","Windows 11 — Chrome",391,746,4680,4787,66,3174,,
 2026-11-30,"https://www.pressreader.com/newspapers/n/the-wall-street-journal","Windows 11 — Chrome",299,743,3602,4361,11,2415,,
+2026-12-04,"https://www.pressreader.com","iPhone 12",1173,,,,,,,
+2026-12-04,"https://www.pressreader.com/usa/usa-today-us-edition/20241113/281535116518251","iPhone 12",1123,,,,,,,
+2026-12-04,"https://www.pressreader.com/catalog","iPhone 12",1030,,,,,,,
+2026-12-04,"https://www.pressreader.com/newspapers/n/the-wall-street-journal","iPhone 12",977,,,,,,,
