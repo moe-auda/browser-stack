@@ -1,0 +1,66 @@
+[
+  {
+    "url": "https://www.pressreader.com",
+    "profile": "Windows 11 — Chrome",
+    "source": "lighthouse",
+    "reportId": null,
+    "metrics": {
+      "pageLoadTime": 453,
+      "firstContentfulPaint": 840,
+      "largestContentfulPaint": 2541,
+      "timeToInteractive": 3882,
+      "totalBlockingTime": 446,
+      "speedIndex": 1549,
+      "browserPerformanceScore": 64
+    },
+    "error": null
+  },
+  {
+    "url": "https://www.pressreader.com/usa/usa-today-us-edition/20241113/281535116518251",
+    "profile": "Windows 11 — Chrome",
+    "source": "lighthouse",
+    "reportId": null,
+    "metrics": {
+      "pageLoadTime": 287,
+      "firstContentfulPaint": 669,
+      "largestContentfulPaint": 3838,
+      "timeToInteractive": 3976,
+      "totalBlockingTime": 72,
+      "speedIndex": 2596,
+      "browserPerformanceScore": 72
+    },
+    "error": null
+  },
+  {
+    "url": "https://www.pressreader.com/catalog",
+    "profile": "Windows 11 — Chrome",
+    "source": "lighthouse",
+    "reportId": null,
+    "metrics": {
+      "pageLoadTime": 305,
+      "firstContentfulPaint": 663,
+      "largestContentfulPaint": 3433,
+      "timeToInteractive": 4362,
+      "totalBlockingTime": 117,
+      "speedIndex": 1875,
+      "browserPerformanceScore": 76
+    },
+    "error": null
+  },
+  {
+    "url": "https://www.pressreader.com/newspapers/n/the-wall-street-journal",
+    "profile": "Windows 11 — Chrome",
+    "source": "lighthouse",
+    "reportId": null,
+    "metrics": {
+      "pageLoadTime": 309,
+      "firstContentfulPaint": 665,
+      "largestContentfulPaint": 4396,
+      "timeToInteractive": 4531,
+      "totalBlockingTime": 80,
+      "speedIndex": 1994,
+      "browserPerformanceScore": 74
+    },
+    "error": null
+  }
+]
