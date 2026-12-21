@@ -795,3 +795,7 @@ date,url,profile,pageLoadTime_ms,firstContentfulPaint_ms,speedIndex_ms,largestCo
 2026-12-20,"https://www.pressreader.com/usa/usa-today-us-edition/20241113/281535116518251","OS X Big Sur — Safari",5063,2648,,,,,,
 2026-12-20,"https://www.pressreader.com/catalog","OS X Big Sur — Safari",4910,3156,,,,,,
 2026-12-20,"https://www.pressreader.com/newspapers/n/the-wall-street-journal","OS X Big Sur — Safari",4773,2076,,,,,,
+2026-12-21,"https://www.pressreader.com","Windows 11 — Chrome",369,793,2492,3983,79,1753,,
+2026-12-21,"https://www.pressreader.com/usa/usa-today-us-edition/20241113/281535116518251","Windows 11 — Chrome",278,795,4138,4897,61,3942,,
+2026-12-21,"https://www.pressreader.com/catalog","Windows 11 — Chrome",248,771,4312,4558,136,1972,,
+2026-12-21,"https://www.pressreader.com/newspapers/n/the-wall-street-journal","Windows 11 — Chrome",270,780,4590,4697,61,2350,,
