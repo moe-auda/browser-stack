@@ -1,0 +1,130 @@
+[
+  {
+    "url": "https://www.pressreader.com",
+    "profile": "Samsung Galaxy S10",
+    "source": "lighthouse",
+    "reportId": null,
+    "metrics": {
+      "pageLoadTime": 314,
+      "firstContentfulPaint": 3285,
+      "largestContentfulPaint": 9524,
+      "timeToInteractive": 16607,
+      "totalBlockingTime": 1015,
+      "speedIndex": 5219,
+      "browserPerformanceScore": 43
+    },
+    "error": null
+  },
+  {
+    "url": "https://www.pressreader.com",
+    "profile": "Samsung Galaxy S24",
+    "source": "lighthouse",
+    "reportId": null,
+    "metrics": {
+      "pageLoadTime": 198,
+      "firstContentfulPaint": 2674,
+      "largestContentfulPaint": 9526,
+      "timeToInteractive": 16433,
+      "totalBlockingTime": 1061,
+      "speedIndex": 4946,
+      "browserPerformanceScore": 45
+    },
+    "error": null
+  },
+  {
+    "url": "https://www.pressreader.com/usa/usa-today-us-edition/20241113/281535116518251",
+    "profile": "Samsung Galaxy S10",
+    "source": "lighthouse",
+    "reportId": null,
+    "metrics": {
+      "pageLoadTime": 213,
+      "firstContentfulPaint": 2702,
+      "largestContentfulPaint": 18940,
+      "timeToInteractive": 19410,
+      "totalBlockingTime": 1116,
+      "speedIndex": 8390,
+      "browserPerformanceScore": 40
+    },
+    "error": null
+  },
+  {
+    "url": "https://www.pressreader.com/usa/usa-today-us-edition/20241113/281535116518251",
+    "profile": "Samsung Galaxy S24",
+    "source": "lighthouse",
+    "reportId": null,
+    "metrics": {
+      "pageLoadTime": 220,
+      "firstContentfulPaint": 2698,
+      "largestContentfulPaint": 17777,
+      "timeToInteractive": 19322,
+      "totalBlockingTime": 1160,
+      "speedIndex": 8975,
+      "browserPerformanceScore": 39
+    },
+    "error": null
+  },
+  {
+    "url": "https://www.pressreader.com/catalog",
+    "profile": "Samsung Galaxy S10",
+    "source": "lighthouse",
+    "reportId": null,
+    "metrics": {
+      "pageLoadTime": 345,
+      "firstContentfulPaint": 2667,
+      "largestContentfulPaint": 17282,
+      "timeToInteractive": 19045,
+      "totalBlockingTime": 1248,
+      "speedIndex": 6204,
+      "browserPerformanceScore": 41
+    },
+    "error": null
+  },
+  {
+    "url": "https://www.pressreader.com/catalog",
+    "profile": "Samsung Galaxy S24",
+    "source": "lighthouse",
+    "reportId": null,
+    "metrics": {
+      "pageLoadTime": 206,
+      "firstContentfulPaint": 2661,
+      "largestContentfulPaint": 17156,
+      "timeToInteractive": 18026,
+      "totalBlockingTime": 1226,
+      "speedIndex": 6075,
+      "browserPerformanceScore": 42
+    },
+    "error": null
+  },
+  {
+    "url": "https://www.pressreader.com/newspapers/n/the-wall-street-journal",
+    "profile": "Samsung Galaxy S10",
+    "source": "lighthouse",
+    "reportId": null,
+    "metrics": {
+      "pageLoadTime": 229,
+      "firstContentfulPaint": 2667,
+      "largestContentfulPaint": 13457,
+      "timeToInteractive": 17286,
+      "totalBlockingTime": 866,
+      "speedIndex": 7010,
+      "browserPerformanceScore": 44
+    },
+    "error": null
+  },
+  {
+    "url": "https://www.pressreader.com/newspapers/n/the-wall-street-journal",
+    "profile": "Samsung Galaxy S24",
+    "source": "lighthouse",
+    "reportId": null,
+    "metrics": {
+      "pageLoadTime": 237,
+      "firstContentfulPaint": 2669,
+      "largestContentfulPaint": 13163,
+      "timeToInteractive": 17285,
+      "totalBlockingTime": 842,
+      "speedIndex": 6965,
+      "browserPerformanceScore": 45
+    },
+    "error": null
+  }
+]
